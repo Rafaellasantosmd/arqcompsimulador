@@ -1,3 +1,11 @@
+<p align="center">
+  <a href="https://rafaellasantosmd.github.io/arqcompsimulador/">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20ABRIR%20O%20SIMULADOR-5b9bff?style=for-the-badge&labelColor=0a1230" alt="Abrir o simulador" height="48">
+  </a>
+</p>
+
+<p align="center"><a href="https://rafaellasantosmd.github.io/arqcompsimulador/">https://rafaellasantosmd.github.io/arqcompsimulador/</a></p>
+
 # Simulador do Ciclo de Instrução
 
 Trabalho de Arquitetura e Organização de Computadores. Simulador interativo que mostra, micro-operação por micro-operação, a busca, a decodificação e a execução de instruções, seguindo o **Material 9** (seção 2.1, Ciclo Básico, e seção 2.3, Exemplo de Ciclo de Instrução).
